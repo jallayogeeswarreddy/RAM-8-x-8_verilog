@@ -79,7 +79,7 @@ The testbench uses case inequality (`!==`) to detect data mismatches, including 
 
 The simulation completed successfully without reporting data mismatches.
 
-See the `Simulation/` directory for the waveform screenshot.
+See the `![RAM Simulation Waveform](Simulation/RAM_waveform.png)/` directory for the waveform screenshot.
 
 ## License
 
