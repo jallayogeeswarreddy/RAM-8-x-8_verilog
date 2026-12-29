@@ -1,3 +1,13 @@
+//======================================================
+// Project      : 8x8 RAM Design Using Verilog HDL
+// Engineer     : Jalla Yogeeswar Reddy
+// File Name    : RAM.v
+// Description  : 8-bit wide, 8-depth synchronous
+//                read/write RAM with active-high
+//                asynchronous reset.
+//======================================================
+
+module RAM (
 module RAM
   (input rst,clk,w_enb,
    input [2:0] w_addr,
